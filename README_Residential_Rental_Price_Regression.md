@@ -2,7 +2,7 @@
 
 A beginner-friendly regression case study that studies how property characteristics and locality relate to monthly residential rent. The project uses Python, Pandas, Scikit-learn's train-test split utility, and Statsmodels OLS regression.
 
-> **Dataset requirement:** The uploaded notebook reads an Excel file named `Residential_Rental_Price_Regression.xlsx`. That dataset was not included with the uploaded notebook. Add the dataset to the repository's `data/` folder (if you are permitted to share it), or update the notebook's file path before running it. Do not upload private or restricted data.
+**DATASET** https://drive.google.com/drive/folders/1ckK3iYmfhaZ4B3Ab1e19H1Js0ujrElme?usp=sharing
 
 ## Project objectives
 
@@ -182,17 +182,12 @@ Open `notebooks/General_Regression_CaseStudy.ipynb` and run the cells from top t
 
 `python` `regression` `linear-regression` `multiple-linear-regression` `statistics` `data-analysis` `pandas` `statsmodels` `scikit-learn` `jupyter-notebook`
 
-## Future improvements
-
-- Add test-set R-squared, MAE, and RMSE.
-- Add actual-vs-predicted and residual diagnostic plots.
-- Check multicollinearity using a correlation matrix or Variance Inflation Factor (VIF).
-- Compare conventional and robust standard errors if regression assumptions are violated.
-- Document the dataset source, licence, and data dictionary.
-- Add a short section explaining the reference categories used for dummy encoding.
 
 ---
 
 **Project type:** Educational regression case study  
 **Model:** Ordinary Least Squares (multiple linear regression)  
 **Target:** `Monthly_Rent_INR`
+
+**AUTHOR**
+**RAJIV RANJAN**
