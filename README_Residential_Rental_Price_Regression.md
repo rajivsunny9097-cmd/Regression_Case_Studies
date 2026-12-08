@@ -25,19 +25,6 @@ residential-rental-price-regression/
     └── General_Regression_CaseStudy.ipynb
 ```
 
-The notebook currently refers to a Google Colab sample-data location:
-
-```python
-df = pd.read_excel('/content/sample_data/Residential_Rental_Price_Regression.xlsx')
-```
-
-If you store the Excel file in the suggested `data/` folder, change that line to:
-
-```python
-df = pd.read_excel('../data/Residential_Rental_Price_Regression.xlsx')
-```
-
-Run the notebook from its `notebooks/` directory for this relative path to work.
 
 ## Dataset fields used
 
