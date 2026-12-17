@@ -1,4 +1,4 @@
-# Residential Rental Price Prediction Using Multiple Linear Regression
+# Residential Rental Price Prediction Using General Linear Regression
 
 A beginner-friendly regression case study that studies how property characteristics and locality relate to monthly residential rent. The project uses Python, Pandas, Scikit-learn's train-test split utility, and Statsmodels OLS regression.
 
